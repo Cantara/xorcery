@@ -97,9 +97,9 @@
             <artifactId>jetty-ee10-websocket-jetty-server</artifactId>
         </dependency>
         <dependency>
-            <groupId>jakarta.enterprise</groupId>
-            <artifactId>jakarta.enterprise.cdi-api</artifactId>
-            <version>4.1.0</version>
+            <groupId>jakarta.cdi</groupId>
+            <artifactId>jakarta.cdi-api</artifactId>
+            <version>5.0.0</version>
         </dependency>
 
         <!-- Logging -->
